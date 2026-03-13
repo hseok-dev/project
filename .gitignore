@@ -1,0 +1,17 @@
+# python
+veny/
+__pycache__/
+*.pyc
+
+# node
+node_modules/
+
+# environment
+.env
+
+# vscode
+.vscode/
+
+# build
+dist/
+buid/
